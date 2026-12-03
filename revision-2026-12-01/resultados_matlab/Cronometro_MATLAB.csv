@@ -1,0 +1,7 @@
+Repeticion,Uso,Tiempo_solve_ms,Iteraciones,Estado_IPOPT
+0,Calentamiento,904.3451,13,Solve_Succeeded
+1,Medicion,893.6613,13,Solve_Succeeded
+2,Medicion,495.7089,13,Solve_Succeeded
+3,Medicion,485.741,13,Solve_Succeeded
+4,Medicion,508.7031,13,Solve_Succeeded
+5,Medicion,524.1473,13,Solve_Succeeded

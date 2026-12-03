@@ -1,0 +1,18 @@
+{
+  "caso": 1,
+  "T_s": 0.01,
+  "N": 236,
+  "intentos": 6,
+  "mediciones": 5,
+  "tiempo_medio_ms": 96.7378733999908,
+  "desv_muestral_ms": 1.1122589600124482,
+  "procesador": "AMD EPYC 9V45 96-Core Processor",
+  "arquitectura": "x86_64",
+  "sistema": "Linux",
+  "Python": "3.12.14",
+  "CasADi": "3.8.2",
+  "NumPy": "2.3.5",
+  "SciPy": "1.17.0",
+  "BLAS_hilos": 1,
+  "metodo": "Cronómetro monotónico alrededor de opti.solve(). Grafo nuevo por repetición."
+}

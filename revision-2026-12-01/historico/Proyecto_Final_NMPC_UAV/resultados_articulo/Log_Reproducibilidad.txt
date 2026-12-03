@@ -1,0 +1,11 @@
+MATLAB Version : 26.1.0.3276743 (R2026a) Update 3
+CasADi Version : 3.8.1
+Solver         : IPOPT (tol = 1.0e-06, max_iter = 1000, Criterio = Solve_Succeeded)
+Integracion    : Euler hacia adelante (Ts = 0.010 s)
+c_pow comun    : 32.548 W/N^1.5 (invariante para los 4 controladores)
+IPOPT NMPC+MAT : Tiempo prom = 3248.32 +/- 2517.69 ms | Iter prom = 11.7 | Exito = 100.0%
+Ahorro prom (media no ponderada) vs PID : 19.15%
+Ahorro prom (media no ponderada) vs LQR : 9.74%
+Ahorro acumulado (energia total) vs PID : 16.50%
+Ahorro acumulado (energia total) vs LQR : 8.37%
+LQR K_pos (x,vx,z,vz) : [-2.000, -1.977, 2.000, 2.145]

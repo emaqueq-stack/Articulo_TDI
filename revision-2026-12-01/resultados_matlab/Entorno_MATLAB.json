@@ -1,0 +1,20 @@
+{
+  "MATLAB": "26.2.0.3386108 (R2026b)",
+  "CasADi": "3.8.1",
+  "plataforma": "PCWIN64",
+  "procesador": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "BLAS": "Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications (CNR branch AVX2)",
+  "fecha": "2026-11-30 21:59:14",
+  "nota": "",
+  "tol_IPOPT": 1E-6,
+  "max_iter": 1000,
+  "Ts_s": 0.01,
+  "c_pow": 32.548,
+  "intervalo_tiempo": "tic/toc alrededor de opti.solve()",
+  "cronometro_caso1": {
+    "calentamientos": 1,
+    "mediciones": 5,
+    "media_ms": 581.59232,
+    "desviacion_muestral_ms": 175.04517586175288
+  }
+}
