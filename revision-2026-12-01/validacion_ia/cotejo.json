@@ -1,0 +1,13 @@
+{
+  "combinaciones": 56,
+  "optimizaciones_exitosas": 14,
+  "max_delta_energia_csv_J": 6.821210263296962e-12,
+  "max_delta_energia_cotejo_matlab_J": 5.00222085975111e-12,
+  "max_delta_energia_reintegrada_vs_csv_J": 6.821210263296962e-12,
+  "max_delta_estado_entre_trazas": 1.2601031329495527e-13,
+  "max_delta_fuerza_entre_trazas_N": 1.545430450278218e-13,
+  "max_residuo_Euler": 3.3281419287156666e-11,
+  "max_exceso_empuje_N": 8.995904424158319e-09,
+  "max_exceso_angular_rad": 0.0,
+  "max_inclinacion_rad": 0.9238077731450903
+}

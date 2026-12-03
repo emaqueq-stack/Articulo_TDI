@@ -1,0 +1,15 @@
+{
+  "Python": "3.12.16",
+  "CasADi": "3.8.2",
+  "NumPy": "2.3.5",
+  "SciPy": "1.17.0",
+  "SO": "Linux",
+  "Arquitectura": "x86_64",
+  "Ts_s": 0.01,
+  "c_pow": 32.548,
+  "ipopt_tol": 1e-06,
+  "ipopt_max_iter": 1000,
+  "condicion_inicial": "origen, reposo",
+  "angulos": "roll y pitch comprobados también en el nodo final",
+  "hilos_BLAS_solicitados": 1
+}
